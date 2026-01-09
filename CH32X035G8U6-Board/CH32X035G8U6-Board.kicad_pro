@@ -52,7 +52,24 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|42872500|80382500|67841c03-1a15-44d8-bba8-42d43f104811|6f9517e0-1abf-4b81-93bb-2692f7b2d630",
+          ""
+        ],
+        [
+          "hole_clearance|43072500|80382500|67841c03-1a15-44d8-bba8-42d43f104811|45c12222-4ff0-4f55-ae71-f21bd99a0d07",
+          ""
+        ],
+        [
+          "hole_clearance|48472500|80382500|d8f35add-2010-40ff-8576-c84de7b0dba1|bbd136bc-23bd-4d50-8cbf-67f8db9d55cd",
+          ""
+        ],
+        [
+          "hole_clearance|48672500|80382500|d8f35add-2010-40ff-8576-c84de7b0dba1|d4a1857a-ce12-40ac-a73d-ecafabe7a047",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -133,7 +150,7 @@
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -597,6 +614,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "space_save_all_events": true,
